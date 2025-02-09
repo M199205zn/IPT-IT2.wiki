@@ -130,6 +130,6 @@ p {
 - The CSS transitions then animate the flap opening and the letter being revealed.
 
 ### Tasks:
-- No. 1: Customize the text, colors, and dimensions to fit your needs.
-- No. 2: Add some moving objects like flowers, hearts, and so on. 
-- No. 3: Personalized the invitation by adding names (Reciever and Sender) by adding PHP commands.
+- DAY 1: Customize the text, colors, and dimensions to fit your needs.
+- DAY 1: Add moving objects like flowers, hearts, and so on. 
+- DAY 2: Personalized the invitation by adding names (Reciever and Sender) by adding PHP commands.
