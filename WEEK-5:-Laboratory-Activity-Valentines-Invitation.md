@@ -129,6 +129,10 @@ p {
 - When the user clicks on the envelope, the `toggleEnvelope()` function is triggered, adding the `open` class to the envelope.
 - The CSS transitions then animate the flap opening and the letter being revealed.
 
+### Instructions for submission:
+- Screenshot the output of the before and after.
+- Screenshot your codes for after editing.
+
 ### Tasks:
 - DAY 1: Customize the text, colors, and dimensions to fit your needs.
 - DAY 1: Add moving objects like flowers, hearts, and so on. 
