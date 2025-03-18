@@ -1,6 +1,6 @@
 
 ###  **Explanation**
-1. **Database Connection**: Connects to MySQL using `mysqli`.
+1. **Database Connection**: Connects to MySQL using `mysql`.
 2. **Create Function (`createUser`)**: Inserts a user into the `users` table using prepared statements.
 3. **Read Function (`readUsers`)**: Fetches and displays all users from the database.
 4. **Example Usage**:
